@@ -1,32 +1,32 @@
-# Banca Online — Diseño de base de datos en MySQL
+# Online Banking — MySQL database design
 
-Proyecto final de *Base de Datos* (ITLA): diseño e implementación completa del esquema
-relacional de una banca en línea.
+Final *Databases* project (ITLA): complete design and implementation of the
+relational schema of an online bank.
 
-## Contenido
+## Contents
 
-- [`banca_online.sql`](banca_online.sql) — script completo: creación de tablas,
-  índices, datos de ejemplo y consultas.
-- [`docs/Banca_Online_BDD_Final.pdf`](docs/Banca_Online_BDD_Final.pdf) — documentación
-  del proyecto con el modelo y las decisiones de diseño.
+- [`banca_online.sql`](banca_online.sql) — full script: table creation,
+  indexes, sample data and queries.
+- [`docs/Banca_Online_BDD_Final.pdf`](docs/Banca_Online_BDD_Final.pdf) — project
+  documentation with the model and design decisions.
 
-## Esquema
+## Schema
 
-El modelo cubre el núcleo de una banca digital: **usuarios**, **cuentas** (ahorro y
-corriente, multi-moneda), **transacciones** (depósitos, retiros y transferencias),
-con integridad referencial mediante claves foráneas y acciones en cascada.
+The model covers the core of a digital bank: **users**, **accounts** (savings and
+checking, multi-currency), **transactions** (deposits, withdrawals and transfers),
+with referential integrity via foreign keys and cascading actions.
 
-## Aspectos destacados
+## Highlights
 
-- **Índices estratégicos** en columnas de búsqueda frecuente (estados, fechas, moneda),
-  con consultas `EXPLAIN` que verifican su uso.
-- **Consultas de negocio**: usuarios activos recientes, saldos por tipo de cuenta y
-  moneda, cuentas abiertas por período, entre otras.
-- **Datos de ejemplo** ficticios para probar el esquema de inmediato.
+- **Strategic indexes** on frequently searched columns (statuses, dates, currency),
+  with `EXPLAIN` queries that verify their use.
+- **Business queries**: recently active users, balances by account type and
+  currency, accounts opened per period, among others.
+- **Sample (fictional) data** to test the schema right away.
 
-## Uso
+## Usage
 
 ```sql
--- En MySQL 8+
+-- On MySQL 8+
 SOURCE banca_online.sql;
 ```
