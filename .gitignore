@@ -1,6 +1,7 @@
-﻿__pycache__/
+__pycache__/
 *.py[cod]
 .venv/
+_tmp_mysql/
 venv/
 .ipynb_checkpoints/
 .env
